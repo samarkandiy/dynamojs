@@ -1,0 +1,6 @@
+<ul>
+    <li>Dynamic Item 1</li>
+    <li>Dynamic Item 2</li>
+    <li>Dynamic Item 3</li>
+    <li>Loaded via AJAX!</li>
+</ul>

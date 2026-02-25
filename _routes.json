@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "include": [
+    "/city/*"
+  ],
+  "exclude": [
+    "/dynamo.js",
+    "/components.js",
+    "/api/*",
+    "/*.html",
+    "/*.css",
+    "/*.js"
+  ]
+}

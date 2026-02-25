@@ -1,0 +1,13 @@
+{
+  "name": "dynamo-site",
+  "version": "1.0.0",
+  "description": "Dynamic site built with Dynamo.js framework",
+  "scripts": {
+    "dev": "node server.js",
+    "dev:cf": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy . --project-name=dynamo-site"
+  },
+  "keywords": ["dynamo", "framework", "cloudflare"],
+  "author": "",
+  "license": "MIT"
+}

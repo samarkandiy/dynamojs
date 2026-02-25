@@ -1,0 +1,32 @@
+{
+    "new-york": {
+        "name": "New York",
+        "state": "New York",
+        "population": "8.3M",
+        "nearby": ["brooklyn", "queens", "manhattan", "bronx"]
+    },
+    "los-angeles": {
+        "name": "Los Angeles",
+        "state": "California",
+        "population": "3.9M",
+        "nearby": ["santa-monica", "pasadena", "long-beach", "glendale"]
+    },
+    "chicago": {
+        "name": "Chicago",
+        "state": "Illinois",
+        "population": "2.7M",
+        "nearby": ["evanston", "naperville", "aurora", "joliet"]
+    },
+    "houston": {
+        "name": "Houston",
+        "state": "Texas",
+        "population": "2.3M",
+        "nearby": ["sugar-land", "pearland", "pasadena", "league-city"]
+    },
+    "miami": {
+        "name": "Miami",
+        "state": "Florida",
+        "population": "470K",
+        "nearby": ["miami-beach", "coral-gables", "hialeah", "fort-lauderdale"]
+    }
+}
